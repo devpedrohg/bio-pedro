@@ -162,6 +162,7 @@
     background:var(--surface-2);border:1px solid var(--border);color:var(--text);
   }
   .icon svg{width:20px;height:20px}
+  .icon.musa{color:var(--accent)}
   .icon.whats{color:#128C7E}
   .icon.insta{color:#c2267c}
   .icon.insta-personal{color:var(--accent-2)}
@@ -239,8 +240,128 @@
   footer .footer-logo{display:block;width:250px;max-width:78vw;height:auto;margin:0 auto}
   footer p{margin:8px 0 0;font-size:12.5px;line-height:1.55;font-weight:500}
 
+  /* MUSA CHAT WIDGET */
+  .musa-fab{
+    position:fixed;right:18px;bottom:18px;z-index:60;
+    display:inline-flex;align-items:center;gap:9px;
+    min-height:54px;padding:0 18px 0 14px;border-radius:999px;
+    background:var(--cta-bg);color:var(--cta-text);
+    border:1px solid var(--border-strong);
+    box-shadow:0 10px 28px rgba(0,0,0,.22);
+    font-family:"Manrope",sans-serif;font-size:14.5px;font-weight:700;letter-spacing:-.01em;
+    cursor:pointer;
+  }
+  .musa-fab:hover{border-color:var(--accent)}
+  .musa-fab:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
+  .musa-fab .fab-ico{
+    width:32px;height:32px;border-radius:50%;display:grid;place-items:center;flex:none;
+    background:var(--cta-btn);color:var(--cta-btn-text);
+  }
+  .musa-fab .fab-ico svg{width:18px;height:18px}
+  .musa-fab .fab-dot{
+    position:absolute;top:-4px;right:-2px;min-width:20px;height:20px;padding:0 5px;border-radius:999px;
+    background:#e11d48;color:#fff;font-size:11px;font-weight:700;display:grid;place-items:center;
+    border:2px solid var(--bg);
+  }
+  .musa-fab.open .fab-dot{display:none}
+
+  .musa-panel{
+    position:fixed;right:18px;bottom:84px;z-index:60;
+    width:min(372px, calc(100vw - 24px));
+    height:min(540px, calc(100dvh - 108px));
+    display:none;flex-direction:column;overflow:hidden;
+    background:var(--surface);border:1px solid var(--border-strong);border-radius:18px;
+    box-shadow:0 24px 60px rgba(0,0,0,.28);
+  }
+  .musa-panel.open{display:flex}
+  .musa-head{
+    display:flex;align-items:center;gap:12px;padding:14px 16px;flex:none;
+    background:var(--cta-bg);color:var(--cta-text);
+  }
+  .musa-head .m-avatar{
+    width:40px;height:40px;border-radius:12px;flex:none;display:grid;place-items:center;
+    background:var(--cta-btn);color:var(--cta-btn-text);
+  }
+  .musa-head .m-avatar svg{width:22px;height:22px}
+  .musa-head .m-id{flex:1;min-width:0}
+  .musa-head .m-id b{display:block;font-family:"Sora",sans-serif;font-size:15.5px;font-weight:700;letter-spacing:-.01em;line-height:1.2}
+  .musa-head .m-id span{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--cta-muted);font-weight:500;margin-top:2px}
+  .musa-head .m-id span i{width:7px;height:7px;border-radius:50%;background:#22c55e;display:inline-block;flex:none}
+  .musa-close{
+    width:34px;height:34px;flex:none;border-radius:9px;display:grid;place-items:center;
+    background:transparent;border:1px solid rgba(255,255,255,.18);color:var(--cta-text);cursor:pointer;
+  }
+  .musa-close:hover{border-color:var(--cta-btn)}
+  .musa-close:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+  .musa-close svg{width:16px;height:16px}
+  .musa-msgs{
+    flex:1;overflow-y:auto;padding:16px 14px;display:flex;flex-direction:column;gap:10px;
+    background:
+      linear-gradient(var(--grid) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid) 1px, transparent 1px),
+      var(--bg);
+    background-size:44px 44px;
+  }
+  .m-row{display:flex;gap:8px;max-width:88%}
+  .m-row.bot{align-self:flex-start}
+  .m-row.user{align-self:flex-end;flex-direction:row-reverse}
+  .m-bubble{
+    padding:10px 13px;border-radius:14px;font-size:14px;line-height:1.55;font-weight:500;
+    overflow-wrap:break-word;
+  }
+  .m-row.bot .m-bubble{background:var(--surface);border:1px solid var(--border);color:var(--text);border-bottom-left-radius:5px}
+  .m-row.user .m-bubble{background:var(--accent);color:#fff;border-bottom-right-radius:5px}
+  @media (prefers-color-scheme: dark){
+    .m-row.user .m-bubble{background:#0e7490}
+  }
+  .m-bubble a{color:var(--accent);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+  .m-row.user .m-bubble a{color:#fff}
+  .m-bubble p{margin:0 0 6px}
+  .m-bubble p:last-child{margin-bottom:0}
+  .m-typing{display:inline-flex;gap:5px;align-items:center;padding:13px 14px}
+  .m-typing i{width:7px;height:7px;border-radius:50%;background:var(--muted-2);animation:musaBlink 1.1s infinite}
+  .m-typing i:nth-child(2){animation-delay:.18s}
+  .m-typing i:nth-child(3){animation-delay:.36s}
+  @keyframes musaBlink{0%,80%,100%{opacity:.25}40%{opacity:1}}
+  .musa-chips{
+    flex:none;display:flex;gap:8px;flex-wrap:wrap;padding:10px 14px 2px;background:var(--bg);
+  }
+  .musa-chips:empty{display:none}
+  .m-chip{
+    padding:7px 12px;border-radius:999px;cursor:pointer;
+    background:var(--surface);border:1px solid var(--border-strong);color:var(--text);
+    font-family:"Manrope",sans-serif;font-size:12.5px;font-weight:700;
+    transition:border-color .15s ease, color .15s ease;
+  }
+  .m-chip:hover{border-color:var(--accent);color:var(--accent)}
+  .m-chip:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+  .musa-form{
+    flex:none;display:flex;gap:8px;padding:12px;background:var(--surface);
+    border-top:1px solid var(--border);
+  }
+  .musa-form input{
+    flex:1;min-width:0;min-height:46px;padding:0 14px;border-radius:11px;
+    background:var(--surface-2);border:1px solid var(--border);color:var(--text);
+    font-family:"Manrope",sans-serif;font-size:14.5px;font-weight:500;
+  }
+  .musa-form input::placeholder{color:var(--muted-2)}
+  .musa-form input:focus{outline:2px solid var(--focus);outline-offset:0;border-color:transparent}
+  .musa-send{
+    width:46px;height:46px;flex:none;border-radius:11px;border:none;cursor:pointer;
+    background:var(--cta-btn);color:var(--cta-btn-text);display:grid;place-items:center;
+    transition:opacity .15s ease;
+  }
+  .musa-send:hover{opacity:.88}
+  .musa-send:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+  .musa-send svg{width:19px;height:19px}
+  @media(max-width:480px){
+    .musa-fab{right:14px;bottom:14px}
+    .musa-panel{right:12px;bottom:80px;height:min(560px, calc(100dvh - 100px))}
+  }
+
   @media (prefers-reduced-motion: reduce){
     *{transition:none !important;scroll-behavior:auto !important}
+    .m-typing i{animation:none;opacity:.6}
   }
 </style>
 </head>
@@ -295,6 +416,15 @@
         </span>
         <span class="text"><b>Falar no WhatsApp</b><span>Solicitar orçamento · (62) 98110-1187</span></span>
         <span class="badge">Resposta rápida</span>
+        <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+
+      <a class="link-card featured" href="https://wa.me/5562981101187?text=Ol%C3%A1%2C%20Pedro!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20o%20Bot%20Musa." target="_blank" rel="noopener">
+        <span class="icon musa">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 8V5" stroke-linecap="round"/><circle cx="12" cy="3.6" r="1.1" fill="currentColor" stroke="none"/><rect x="4" y="8" width="16" height="11" rx="3"/><circle cx="9" cy="13" r="1.1" fill="currentColor" stroke="none"/><circle cx="15" cy="13" r="1.1" fill="currentColor" stroke="none"/><path d="M9.5 16.2h5" stroke-linecap="round"/></svg>
+        </span>
+        <span class="text"><b>Bot Musa</b><span>Meu assistente virtual com IA · peça informações</span></span>
+        <span class="badge">Novo</span>
         <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
 
@@ -437,6 +567,212 @@
   </footer>
 
 </main>
+
+<!-- MUSA CHAT -->
+<button class="musa-fab" id="musaFab" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="musaPanel" aria-label="Conversar com a Musa, assistente virtual do Pedro">
+  <span class="fab-ico" aria-hidden="true">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5c-1.5 0-3-.4-4.2-1.1L3 20l1.1-5.3A8.5 8.5 0 1 1 21 11.5Z" stroke-linejoin="round"/><circle cx="8.6" cy="11.5" r="1" fill="currentColor" stroke="none"/><circle cx="12.5" cy="11.5" r="1" fill="currentColor" stroke="none"/><circle cx="16.4" cy="11.5" r="1" fill="currentColor" stroke="none"/></svg>
+  </span>
+  Falar com a Musa
+  <span class="fab-dot" id="musaDot" aria-hidden="true">1</span>
+</button>
+
+<section class="musa-panel" id="musaPanel" role="dialog" aria-modal="false" aria-label="Chat com a Musa, assistente virtual do Pedro">
+  <div class="musa-head">
+    <span class="m-avatar" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 8V5" stroke-linecap="round"/><circle cx="12" cy="3.6" r="1.1" fill="currentColor" stroke="none"/><rect x="4" y="8" width="16" height="11" rx="3"/><circle cx="9" cy="13" r="1.1" fill="currentColor" stroke="none"/><circle cx="15" cy="13" r="1.1" fill="currentColor" stroke="none"/><path d="M9.5 16.2h5" stroke-linecap="round"/></svg>
+    </span>
+    <span class="m-id">
+      <b>Musa</b>
+      <span><i></i> Assistente do Pedro · responde na hora</span>
+    </span>
+    <button class="musa-close" id="musaClose" type="button" aria-label="Fechar o chat">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+
+  <div class="musa-msgs" id="musaMsgs" aria-live="polite"></div>
+  <div class="musa-chips" id="musaChips"></div>
+
+  <form class="musa-form" id="musaForm">
+    <input id="musaInput" type="text" autocomplete="off" maxlength="300" placeholder="Pergunte sobre serviços, orçamento…" aria-label="Escreva sua mensagem para a Musa" />
+    <button class="musa-send" type="submit" aria-label="Enviar mensagem">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M21 3L10.5 13.5M21 3l-6.8 18-3.7-7.5L3 9.8 21 3Z"/></svg>
+    </button>
+  </form>
+</section>
+
+<script>
+(function(){
+  var fab = document.getElementById('musaFab');
+  var panel = document.getElementById('musaPanel');
+  var closeBtn = document.getElementById('musaClose');
+  var msgs = document.getElementById('musaMsgs');
+  var chipsBox = document.getElementById('musaChips');
+  var form = document.getElementById('musaForm');
+  var input = document.getElementById('musaInput');
+  var greeted = false;
+  var busy = false;
+
+  var WA = 'https://wa.me/5562981101187';
+  function waLink(text, label){
+    return '<a href="' + WA + '?text=' + encodeURIComponent(text) + '" target="_blank" rel="noopener">' + label + '</a>';
+  }
+
+  var R = {
+    greeting: '<p>Oi! Eu sou a <strong>Musa</strong>, a assistente virtual do Pedro. Posso te contar sobre os serviços dele, a PH Creative, os achadinhos e como pedir um orçamento.</p><p>Sobre o que você quer saber?</p>',
+    servicos: '<p>O Pedro trabalha com presença digital completa:</p><p>• <strong>Sites Profissionais</strong> rápidos e feitos para converter<br>• <strong>Landing Pages</strong> para vendas e captação de leads<br>• <strong>Catálogos Digitais</strong> interativos, com venda pelo WhatsApp<br>• <strong>Identidade Visual</strong> — logo e marca completa<br>• <strong>Design para Redes Sociais</strong> — posts e carrosséis<br>• <strong>PH Analisa</strong> — análise do seu Instagram</p><p>Quer detalhes de algum deles?</p>',
+    orcamento: '<p>Orçamento é sem compromisso! Cada projeto é montado sob medida, então o Pedro passa o valor certinho depois de entender o que você precisa.</p><p>É só chamar: ' + waLink('Olá, Pedro! Vim pelo chat da Musa e quero solicitar um orçamento.', 'pedir orçamento no WhatsApp') + ' — (62) 98110-1187.</p>',
+    sites: '<p><strong>Sites Profissionais:</strong> site rápido, bonito e feito para transformar visitantes em clientes. E <strong>Landing Pages</strong>: páginas focadas em vendas, lançamentos e captação de leads.</p><p>Quer um para o seu negócio? ' + waLink('Olá, Pedro! Quero informações sobre Sites Profissionais.', 'Falar com o Pedro') + '</p>',
+    catalogos: '<p><strong>Catálogos Digitais:</strong> um catálogo interativo para apresentar seus produtos e vender direto pelo WhatsApp — prático para você e para o cliente.</p><p>Quer ver como funciona? ' + waLink('Olá, Pedro! Quero informações sobre Catálogos Digitais.', 'Pedir informações') + '</p>',
+    identidade: '<p><strong>Identidade Visual:</strong> logo e identidade completa para a sua marca ser reconhecida e lembrada — do conceito às aplicações.</p><p>Quer começar a sua? ' + waLink('Olá, Pedro! Quero informações sobre Identidade Visual.', 'Falar com o Pedro') + '</p>',
+    social: '<p><strong>Design para Redes Sociais:</strong> posts e carrosséis que param o scroll e atraem clientes, com visual profissional e consistente para o seu perfil.</p><p>Quer dar esse passo? ' + waLink('Olá, Pedro! Quero informações sobre Design para Redes Sociais.', 'Pedir informações') + '</p>',
+    analisa: '<p>O <strong>PH Analisa</strong> é uma análise do seu Instagram com os pontos de melhoria na prática — o que ajustar no perfil, no conteúdo e na apresentação para atrair mais clientes.</p><p>Quer a sua? ' + waLink('Olá, Pedro! Quero uma análise do meu Instagram (PH Analisa).', 'Pedir minha análise') + '</p>',
+    pedro: '<p>O <strong>Pedro Henrique Campos</strong> é empreendedor digital em Aparecida de Goiânia (GO) e fundador da <strong>PH Creative</strong>. Ele ajuda marcas e negócios a terem uma presença digital profissional — do visual das redes sociais ao site que vende. O lema dele: <strong>criatividade sem barreiras</strong>.</p>',
+    agencia: '<p>A <strong>PH Creative</strong> é a agência do Pedro: design, sites, landing pages, catálogos digitais e presença digital para marcas que querem crescer.</p><p>Conheça: <a href="https://phcreative.pages.dev/" target="_blank" rel="noopener">phcreative.pages.dev</a> · Instagram: <a href="https://www.instagram.com/phcreativeoficial" target="_blank" rel="noopener">@phcreativeoficial</a></p>',
+    achados: '<p>No <strong>Achados do Pê</strong> o Pedro garimpa achadinhos e promoções todos os dias. Você encontra as ofertas no Instagram <a href="https://instagram.com/achadosdope" target="_blank" rel="noopener">@achadosdope</a>, na página dele no <a href="https://www.mercadolivre.com.br/social/achadosdope" target="_blank" rel="noopener">Mercado Livre</a>, na coleção da <a href="https://collshp.com/achadosdope" target="_blank" rel="noopener">Shopee</a> e na lojinha <a href="https://www.magazinevoce.com.br/magazinepedrohcampos/" target="_blank" rel="noopener">Magazine Você</a>.</p><p>E no <strong>Grupo VIP</strong> as ofertas chegam em primeira mão: <a href="https://chat.whatsapp.com/EEStZSAw9BE9a2HBXQWrXM" target="_blank" rel="noopener">entrar no grupo</a>.</p>',
+    vip: '<p>O <strong>Grupo VIP do Achados do Pê</strong> recebe ofertas relâmpago, cupons e alertas de preço antes de todo mundo.</p><p><a href="https://chat.whatsapp.com/EEStZSAw9BE9a2HBXQWrXM" target="_blank" rel="noopener">Entrar no Grupo VIP no WhatsApp</a></p>',
+    lojas: '<p>As lojinhas do Pedro:</p><p>• <a href="https://www.mercadolivre.com.br/social/achadosdope" target="_blank" rel="noopener">Mercado Livre — Achados do Pê</a><br>• <a href="https://collshp.com/achadosdope" target="_blank" rel="noopener">Shopee — Coleção Achados do Pê</a><br>• <a href="https://www.magazinevoce.com.br/magazinepedrohcampos/" target="_blank" rel="noopener">Magazine Você — Magazine Pedrohcampos</a></p>',
+    instagram: '<p>Os perfis do Pedro:</p><p>• Pessoal: <a href="https://www.instagram.com/itspedroh" target="_blank" rel="noopener">@itspedroh</a> — dia a dia e novidades<br>• PH Creative: <a href="https://www.instagram.com/phcreativeoficial" target="_blank" rel="noopener">@phcreativeoficial</a> — bastidores e projetos<br>• Achadinhos: <a href="https://instagram.com/achadosdope" target="_blank" rel="noopener">@achadosdope</a></p>',
+    contato: '<p>O jeito mais rápido de falar com o Pedro é o WhatsApp: <strong>(62) 98110-1187</strong>.</p><p>' + waLink('Olá, Pedro! Vim pelo seu link na bio e quero saber mais.', 'Abrir conversa no WhatsApp') + '</p>',
+    local: '<p>O Pedro é de <strong>Aparecida de Goiânia (GO)</strong> e atende clientes de qualquer lugar — os serviços são digitais, então dá para fazer tudo online, com conversa e entregas pelo WhatsApp.</p>',
+    prazo: '<p>O prazo depende do projeto: uma landing page é mais rápida que um site completo, por exemplo. O Pedro te passa o prazo certinho junto com o orçamento, sem compromisso.</p><p>' + waLink('Olá, Pedro! Quero saber prazos e orçamento para um projeto.', 'Perguntar no WhatsApp') + '</p>',
+    pagamento: '<p>As condições de pagamento são combinadas direto com o Pedro na conversa, de acordo com o projeto. Ele te passa tudo com transparência antes de começar.</p><p>' + waLink('Olá, Pedro! Quero informações sobre um projeto.', 'Conversar no WhatsApp') + '</p>',
+    musa: '<p>Eu sou a <strong>Musa</strong>, a assistente virtual do Pedro. Moro aqui no cantinho desta página e respondo na hora sobre os serviços dele, a PH Creative e os achadinhos. Para assuntos específicos ou orçamento fechado, te conecto com o Pedro no WhatsApp.</p>',
+    obrigado: '<p>Por nada! Se precisar de mais alguma coisa, é só perguntar. E se quiser falar direto com o Pedro: ' + waLink('Olá, Pedro! Vim pelo chat da Musa.', 'WhatsApp dele') + '.</p>',
+    tchau: '<p>Até mais! Quando quiser, estou aqui no cantinho. E o Pedro te atende no WhatsApp (62) 98110-1187.</p>',
+    fallback: '<p>Hmm, essa eu não sei responder por aqui — mas não quero te deixar sem resposta!</p><p>Posso te ajudar com: <strong>serviços</strong>, <strong>orçamento</strong>, <strong>PH Creative</strong>, <strong>achadinhos</strong> e <strong>contato</strong>. Ou fala direto com o Pedro: ' + waLink('Olá, Pedro! Vim pelo chat da Musa e tenho uma pergunta.', 'WhatsApp (62) 98110-1187') + '.</p>'
+  };
+
+  var CHIP_SETS = {
+    start: ['Quais os serviços?', 'Pedir orçamento', 'Quem é o Pedro?', 'Achadinhos e ofertas'],
+    servicos: ['Sites e landing pages', 'Catálogos digitais', 'Identidade visual', 'Pedir orçamento'],
+    contato: ['Pedir orçamento', 'Instagram do Pedro', 'Grupo VIP']
+  };
+
+  function norm(s){
+    return (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  }
+  function has(t, words){
+    for (var i = 0; i < words.length; i++){ if (t.indexOf(words[i]) !== -1) return true; }
+    return false;
+  }
+
+  function answer(raw){
+    var t = norm(raw);
+    if (has(t, ['orcamento', 'preco', 'quanto custa', 'quanto fica', 'valor', 'tabela de preco', 'investimento'])) return { html: R.orcamento, chips: CHIP_SETS.contato };
+    if (has(t, ['catalogo'])) return { html: R.catalogos, chips: CHIP_SETS.servicos };
+    if (has(t, ['landing'])) return { html: R.sites, chips: CHIP_SETS.servicos };
+    if (has(t, ['site', 'sites', 'pagina', 'paginas'])) return { html: R.sites, chips: CHIP_SETS.servicos };
+    if (has(t, ['identidade', 'logotipo', 'logo', 'marca'])) return { html: R.identidade, chips: CHIP_SETS.servicos };
+    if (has(t, ['analisa', 'analise'])) return { html: R.analisa, chips: CHIP_SETS.contato };
+    if (has(t, ['carrossel', 'carrosseis', 'posts', 'post', 'redes sociais', 'social media', 'design'])) return { html: R.social, chips: CHIP_SETS.servicos };
+    if (has(t, ['grupo vip', 'grupo', 'vip'])) return { html: R.vip, chips: CHIP_SETS.start };
+    if (has(t, ['mercado livre', 'shopee', 'magalu', 'magazine', 'lojinha', 'loja'])) return { html: R.lojas, chips: CHIP_SETS.start };
+    if (has(t, ['achad', 'oferta', 'promocao', 'cupom', 'desconto', 'barato'])) return { html: R.achados, chips: CHIP_SETS.start };
+    if (has(t, ['ph creative', 'agencia', 'empresa'])) return { html: R.agencia, chips: CHIP_SETS.servicos };
+    if (has(t, ['servico', 'o que voce faz', 'o que ele faz', 'trabalha com', 'faz o que', 'oferece'])) return { html: R.servicos, chips: CHIP_SETS.servicos };
+    if (has(t, ['quem e', 'sobre o pedro', 'pedro', 'conhecer'])) return { html: R.pedro, chips: CHIP_SETS.start };
+    if (has(t, ['instagram', 'insta', '@'])) return { html: R.instagram, chips: CHIP_SETS.start };
+    if (has(t, ['whatsapp', 'contato', 'telefone', 'numero', 'celular', 'falar com', 'chamar'])) return { html: R.contato, chips: CHIP_SETS.contato };
+    if (has(t, ['onde', 'cidade', 'goiania', 'localizacao', 'atende', 'endereco'])) return { html: R.local, chips: CHIP_SETS.start };
+    if (has(t, ['prazo', 'demora', 'quanto tempo', 'entrega'])) return { html: R.prazo, chips: CHIP_SETS.contato };
+    if (has(t, ['pagamento', 'pagar', 'pix', 'parcela', 'cartao'])) return { html: R.pagamento, chips: CHIP_SETS.contato };
+    if (has(t, ['musa', 'bot', 'robo', 'inteligencia artificial', 'quem e voce', 'seu nome'])) return { html: R.musa, chips: CHIP_SETS.start };
+    if (has(t, ['obrigad', 'valeu', 'brigad'])) return { html: R.obrigado, chips: CHIP_SETS.start };
+    if (has(t, ['tchau', 'ate mais', 'fui'])) return { html: R.tchau, chips: [] };
+    if (has(t, ['oi', 'ola', 'bom dia', 'boa tarde', 'boa noite', 'eai', 'e ai', 'hey', 'opa'])) return { html: R.greeting, chips: CHIP_SETS.start };
+    return { html: R.fallback, chips: CHIP_SETS.start };
+  }
+
+  function scrollDown(){ msgs.scrollTop = msgs.scrollHeight; }
+
+  function addMsg(html, who){
+    var row = document.createElement('div');
+    row.className = 'm-row ' + who;
+    var bubble = document.createElement('div');
+    bubble.className = 'm-bubble';
+    if (who === 'user'){ bubble.textContent = html; } else { bubble.innerHTML = html; }
+    row.appendChild(bubble);
+    msgs.appendChild(row);
+    scrollDown();
+    return row;
+  }
+
+  function setChips(list){
+    chipsBox.innerHTML = '';
+    (list || []).forEach(function(label){
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'm-chip';
+      b.textContent = label;
+      b.addEventListener('click', function(){ send(label); });
+      chipsBox.appendChild(b);
+    });
+  }
+
+  function botReply(text){
+    busy = true;
+    setChips([]);
+    var typing = document.createElement('div');
+    typing.className = 'm-row bot';
+    typing.innerHTML = '<div class="m-bubble m-typing" aria-hidden="true"><i></i><i></i><i></i></div>';
+    msgs.appendChild(typing);
+    scrollDown();
+    var res = answer(text);
+    var delay = Math.min(650 + res.html.length * 0.6, 1400);
+    setTimeout(function(){
+      typing.remove();
+      addMsg(res.html, 'bot');
+      setChips(res.chips);
+      busy = false;
+    }, delay);
+  }
+
+  function send(text){
+    var value = (text || '').trim();
+    if (!value || busy) return;
+    addMsg(value, 'user');
+    botReply(value);
+  }
+
+  function openPanel(){
+    panel.classList.add('open');
+    fab.classList.add('open');
+    fab.setAttribute('aria-expanded', 'true');
+    if (!greeted){
+      greeted = true;
+      busy = true;
+      setTimeout(function(){
+        addMsg(R.greeting, 'bot');
+        setChips(CHIP_SETS.start);
+        busy = false;
+      }, 350);
+    }
+    setTimeout(function(){ input.focus(); }, 60);
+  }
+  function closePanel(){
+    panel.classList.remove('open');
+    fab.classList.remove('open');
+    fab.setAttribute('aria-expanded', 'false');
+    fab.focus();
+  }
+
+  fab.addEventListener('click', function(){
+    if (panel.classList.contains('open')){ closePanel(); } else { openPanel(); }
+  });
+  closeBtn.addEventListener('click', closePanel);
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && panel.classList.contains('open')) closePanel();
+  });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = input.value;
+    input.value = '';
+    send(v);
+  });
+})();
+</script>
 <script>
 (function(){
   document.querySelectorAll('img[data-b64]').forEach(function(img){
