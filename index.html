@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Links oficiais de Pedro Henrique Campos — Empreendedor Digital e fundador da PH Creative. WhatsApp, Instagram e serviços." />
+<link rel="icon" href="data:," />
+<title>Link na Bio — Pedro Henrique Campos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Manrope:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f7f7f8;
+    --surface:#ffffff;
+    --surface-2:#f0f0f3;
+    --border:#e3e3e8;
+    --border-strong:#d2d2da;
+    --text:#0b0b10;
+    --muted:#55555f;
+    --muted-2:#8b8b96;
+    --accent:#0e7490;
+    --accent-soft:rgba(14,116,144,.08);
+    --accent-2:#6d28d9;
+    --grid:rgba(11,11,16,.045);
+    --chip-bg:#ffffff;
+    --cta-bg:#0b0b10;
+    --cta-text:#f4f4f6;
+    --cta-muted:#a6a6b3;
+    --cta-btn:#22d3ee;
+    --cta-btn-text:#06222a;
+    --focus:#0e7490;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#08080d;
+      --surface:#101018;
+      --surface-2:#17171f;
+      --border:rgba(255,255,255,.09);
+      --border-strong:rgba(255,255,255,.16);
+      --text:#f2f2f5;
+      --muted:#a3a3b0;
+      --muted-2:#6f6f7d;
+      --accent:#22d3ee;
+      --accent-soft:rgba(34,211,238,.10);
+      --accent-2:#a78bfa;
+      --grid:rgba(255,255,255,.035);
+      --chip-bg:#101018;
+      --cta-bg:#101018;
+      --cta-text:#f2f2f5;
+      --cta-muted:#a3a3b0;
+      --cta-btn:#22d3ee;
+      --cta-btn-text:#06222a;
+      --focus:#22d3ee;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Manrope", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    color:var(--text);
+    background:
+      linear-gradient(var(--grid) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid) 1px, transparent 1px),
+      radial-gradient(560px 300px at 50% -80px, var(--accent-soft), transparent 70%),
+      var(--bg);
+    background-size:44px 44px, 44px 44px, auto, auto;
+    min-height:100vh;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  a:focus-visible{outline:2px solid var(--focus);outline-offset:3px;border-radius:6px}
+  .wrap{
+    max-width:520px;
+    margin:0 auto;
+    padding:44px 20px 40px;
+  }
+  .mono{font-family:"IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace}
+
+  /* PROFILE */
+  .profile{text-align:center}
+  .avatar-wrap{
+    width:96px;height:96px;margin:0 auto 20px;position:relative;
+  }
+  .avatar{
+    width:96px;height:96px;border-radius:24px;
+    background:var(--surface);
+    border:1px solid var(--border-strong);
+    display:block;object-fit:cover;object-position:50% 12%;
+  }
+  .status-dot{
+    position:absolute;right:-3px;bottom:-3px;width:16px;height:16px;border-radius:50%;
+    background:#22c55e;border:3px solid var(--bg);
+  }
+  h1{
+    font-family:"Sora",sans-serif;
+    font-size:27px;line-height:1.15;letter-spacing:-.02em;margin:0;font-weight:700;
+  }
+  .role{
+    margin:10px auto 0;max-width:380px;font-size:15px;line-height:1.55;color:var(--muted);font-weight:500;
+  }
+  .role strong{color:var(--text);font-weight:700}
+  .meta{
+    display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:18px;
+  }
+  .pill{
+    display:inline-flex;align-items:center;gap:7px;
+    padding:6px 12px;border-radius:999px;
+    background:var(--chip-bg);border:1px solid var(--border);
+    font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:500;color:var(--muted);
+  }
+  .pill i{width:6px;height:6px;border-radius:50%;background:#22c55e;display:inline-block}
+  .pill svg{width:13px;height:13px;flex:none;color:var(--muted-2)}
+
+  /* SOCIAL ROW */
+  .socials{display:flex;justify-content:center;gap:8px;margin:22px 0 4px}
+  .social{
+    width:42px;height:42px;border-radius:10px;display:grid;place-items:center;
+    background:var(--surface);border:1px solid var(--border);color:var(--muted);
+    transition:border-color .15s ease, color .15s ease, background .15s ease;
+  }
+  .social:hover{border-color:var(--accent);color:var(--accent)}
+  .social svg{width:19px;height:19px}
+
+  /* DIVIDER STRIP */
+  .strip{
+    margin:30px 0 2px;padding:10px 2px;
+    border-top:1px solid var(--border);border-bottom:1px solid var(--border);
+    font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--muted-2);text-align:center;line-height:1.9;
+  }
+  .strip b{color:var(--accent);font-weight:500}
+
+  /* SECTIONS */
+  .section{margin-top:32px}
+  .section-head{display:flex;align-items:center;gap:12px;margin:0 0 14px}
+  .section-head h2{
+    font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0;white-space:nowrap;
+  }
+  .section-head::after{content:"";height:1px;flex:1;background:var(--border)}
+  .section-head .tag{
+    font-family:"IBM Plex Mono",monospace;font-size:10.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--accent);background:var(--accent-soft);
+    padding:4px 9px;border-radius:999px;border:1px solid var(--border);
+    white-space:nowrap;
+  }
+
+  /* LINK CARDS */
+  .links{display:flex;flex-direction:column;gap:10px}
+  .link-card{
+    display:flex;align-items:center;gap:14px;
+    min-height:64px;padding:13px 16px;
+    background:var(--surface);border:1px solid var(--border);border-radius:14px;
+    transition:border-color .15s ease, background .15s ease;
+  }
+  .link-card:hover{border-color:var(--accent)}
+  .icon{
+    width:40px;height:40px;flex:none;border-radius:10px;display:grid;place-items:center;
+    background:var(--surface-2);border:1px solid var(--border);color:var(--text);
+  }
+  .icon svg{width:20px;height:20px}
+  .icon.whats{color:#128C7E}
+  .icon.insta{color:#c2267c}
+  .icon.insta-personal{color:var(--accent-2)}
+  .icon.agency{color:var(--accent-2)}
+  .icon.vip{color:#128C7E}
+  .icon.achados{color:#d95d00}
+  .icon.meli{color:#b45309}
+  .icon.shopee{color:#d94f04}
+  .icon.magalu{color:#0f6fd6}
+  @media (prefers-color-scheme: dark){
+    .icon.whats,.icon.vip{color:#4ade80}
+    .icon.insta{color:#f472b6}
+    .icon.achados{color:#fb923c}
+    .icon.meli{color:#facc15}
+    .icon.shopee{color:#fb923c}
+    .icon.magalu{color:#60a5fa}
+  }
+  .text{flex:1;min-width:0}
+  .text b{display:block;font-size:15.5px;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+  .text span{display:block;font-size:13px;line-height:1.4;color:var(--muted);margin-top:2px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  @media(max-width:420px){ .text span{white-space:normal} }
+  .arrow{flex:none;display:grid;place-items:center;color:var(--muted-2);transition:color .15s ease, transform .15s ease}
+  .arrow svg{width:17px;height:17px}
+  .link-card:hover .arrow{color:var(--accent);transform:translateX(2px)}
+
+  .link-card.featured{border-color:var(--border-strong);background:linear-gradient(90deg, var(--accent-soft), transparent 65%), var(--surface)}
+  .badge{
+    flex:none;font-family:"IBM Plex Mono",monospace;font-size:10px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--accent);border:1px solid var(--border-strong);border-radius:999px;padding:4px 9px;white-space:nowrap;
+  }
+  @media(max-width:420px){ .badge{display:none} }
+
+  /* SERVICES */
+  .services{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media(max-width:380px){ .services{grid-template-columns:1fr} }
+  .service{
+    padding:16px;border-radius:14px;background:var(--surface);border:1px solid var(--border);
+    display:flex;flex-direction:column;gap:9px;min-height:118px;
+    transition:border-color .15s ease;
+  }
+  .service:hover{border-color:var(--accent)}
+  .service.top{border-color:var(--border-strong)}
+  .service .s-icon{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;background:var(--surface-2);border:1px solid var(--border);color:var(--accent)}
+  .service .s-icon svg{width:18px;height:18px}
+  .service b{font-size:14.5px;line-height:1.3;font-weight:700;letter-spacing:-.01em}
+  .service p{margin:0;font-size:13px;line-height:1.5;color:var(--muted);font-weight:500}
+  .service .go{margin-top:auto;font-size:12.5px;font-weight:700;color:var(--accent);display:inline-flex;align-items:center;gap:4px}
+
+  /* ABOUT */
+  .about{
+    margin-top:32px;padding:20px;border-radius:14px;background:var(--surface);
+    border:1px solid var(--border);
+  }
+  .about h3{margin:0 0 8px;font-family:"Sora",sans-serif;font-size:15px;font-weight:600;letter-spacing:-.01em}
+  .about p{margin:0;font-size:14.5px;line-height:1.65;color:var(--muted);font-weight:500}
+  .about p strong{color:var(--text);font-weight:700}
+
+  /* CTA */
+  .cta{
+    margin-top:16px;padding:28px 22px;border-radius:14px;text-align:center;
+    background:var(--cta-bg);color:var(--cta-text);border:1px solid var(--border);
+  }
+  .cta h3{font-family:"Sora",sans-serif;font-size:20px;line-height:1.25;margin:0 0 8px;font-weight:700;letter-spacing:-.01em}
+  .cta h3 .hl{color:var(--cta-btn)}
+  .cta p{margin:0 auto 18px;max-width:360px;font-size:14.5px;line-height:1.55;color:var(--cta-muted);font-weight:500}
+  .cta a{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    min-height:50px;padding:0 20px;border-radius:10px;background:var(--cta-btn);color:var(--cta-btn-text);font-weight:700;font-size:15px;width:100%;
+    transition:opacity .15s ease;
+  }
+  .cta a:hover{opacity:.88}
+  .cta a svg{width:19px;height:19px}
+
+  footer{text-align:center;padding:30px 10px 4px;color:var(--muted-2)}
+  footer .footer-logo{display:block;width:250px;max-width:78vw;height:auto;margin:0 auto}
+  footer p{margin:8px 0 0;font-size:12.5px;line-height:1.55;font-weight:500}
+
+  @media (prefers-reduced-motion: reduce){
+    *{transition:none !important;scroll-behavior:auto !important}
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <!-- PROFILE -->
+  <header class="profile">
+    <div class="avatar-wrap">
+      <img class="avatar" src="" data-b64="assets/img-1.b64" alt="Foto de Pedro Henrique Campos" width="96" height="96" />
+      <div class="status-dot" aria-hidden="true"></div>
+    </div>
+
+    <h1>Pedro Henrique Campos</h1>
+    <p class="role"><strong>Empreendedor Digital</strong> · Fundador da <strong>PH Creative</strong><br>Criatividade sem barreiras — design, sites e presença digital para marcas que querem crescer.</p>
+
+    <div class="meta" aria-label="Informações">
+      <span class="pill"><i></i> Disponível para novos projetos</span>
+      <span class="pill">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        Aparecida de Goiânia · GO
+      </span>
+    </div>
+
+    <div class="socials" aria-label="Redes sociais">
+      <a class="social" href="https://www.instagram.com/itspedroh" target="_blank" rel="noopener" aria-label="Instagram pessoal @itspedroh">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a class="social" href="https://www.instagram.com/phcreativeoficial" target="_blank" rel="noopener" aria-label="Instagram PH Creative @phcreativeoficial">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a class="social" href="https://wa.me/5562981101187?text=Ol%C3%A1%2C%20Pedro!%20Vim%20pelo%20seu%20link%20na%20bio%20e%20quero%20saber%20mais." target="_blank" rel="noopener" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
+      </a>
+      <a class="social" href="https://phcreative.pages.dev/" target="_blank" rel="noopener" aria-label="Site PH Creative">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.9 5.7 3.9 9S14.5 18.4 12 21c-2.5-2.6-3.9-5.7-3.9-9S9.5 5.6 12 3Z"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- STRIP -->
+  <div class="strip" aria-hidden="true">Criatividade sem barreiras <b>·</b> Sites <b>·</b> Design <b>·</b> Landing Pages <b>·</b> Catálogos <b>·</b> Achadinhos</div>
+
+  <!-- MAIN LINKS -->
+  <section class="section" aria-labelledby="links-title">
+    <div class="section-head"><h2 id="links-title">Links principais</h2></div>
+    <div class="links">
+
+      <a class="link-card featured" href="https://wa.me/5562981101187?text=Ol%C3%A1%2C%20Pedro!%20Quero%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+        <span class="icon whats">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
+        </span>
+        <span class="text"><b>Falar no WhatsApp</b><span>Solicitar orçamento · (62) 98110-1187</span></span>
+        <span class="badge">Resposta rápida</span>
+        <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+
+      <a class="link-card" href="https://phcreative.pages.dev/" target="_blank" rel="noopener">
+        <span class="icon agency">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V8l8-5 8 5v12"/><path d="M9 20v-6h6v6"/><path d="M4 20h16"/></svg>
+        </span>
+        <span class="text"><b>PH Creative — Minha agência</b><span>Portfólio, serviços e orçamento</span></span>
+        <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+
+      <a class="link-card" href="https://www.instagram.com/phcreativeoficial" target="_blank" rel="noopener">
+        <span class="icon insta">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <span class="text"><b>Instagram da PH Creative</b><span>@phcreativeoficial · bastidores e projetos</span></span>
+        <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+
+      <a class="link-card" href="https://www.instagram.com/itspedroh" target="_blank" rel="noopener">
+        <span class="icon insta-personal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+        </span>
+        <span class="text"><b>Meu Instagram pessoal</b><span>@itspedroh · dia a dia e novidades</span></span>
+        <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+
+      <a class="link-card featured" href="https://chat.whatsapp.com/EEStZSAw9BE9a2HBXQWrXM" target="_blank" rel="noopener">
+        <span class="icon vip">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
+        </span>
+        <span class="text"><b>Grupo VIP no WhatsApp</b><span>Ofertas e achadinhos em primeira mão</span></span>
+        <span class="badge">Grupo VIP</span>
+        <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+
+      <a class="link-card" href="https://instagram.com/achadosdope" target="_blank" rel="noopener">
+        <span class="icon achados">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 7h15l-1.5 9h-12L5 3H2"/><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/><path d="M9.5 10.5l1.2 1.2 2.3-2.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="text"><b>Achados do Pê</b><span>@achadosdope · achadinhos e promoções</span></span>
+        <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+
+      <a class="link-card" href="https://www.mercadolivre.com.br/social/achadosdope" target="_blank" rel="noopener">
+        <span class="icon meli">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h15l-1.2 9.2a2 2 0 0 1-2 1.8H8.6a2 2 0 0 1-2-1.7L4.6 4H2.5"/><circle cx="9.5" cy="21" r="1.3" fill="currentColor" stroke="none"/><circle cx="17.5" cy="21" r="1.3" fill="currentColor" stroke="none"/><path d="M9 12.5l2 2 4-4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="text"><b>Mercado Livre — Achados do Pê</b><span>Minha página no Mercado Livre · ofertas e achadinhos</span></span>
+        <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+
+      <a class="link-card" href="https://collshp.com/achadosdope" target="_blank" rel="noopener">
+        <span class="icon shopee">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/><path d="M9.5 13.5l2 2 3.5-3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="text"><b>Shopee — Coleção Achados do Pê</b><span>Minha coleção na Shopee · promoções e achadinhos</span></span>
+        <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+
+      <a class="link-card" href="https://www.magazinevoce.com.br/magazinepedrohcampos/" target="_blank" rel="noopener">
+        <span class="icon magalu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7l1.2-3h13.6L20 7"/><path d="M4 7h16v2.5a2.8 2.8 0 0 1-5.6 0A2.8 2.8 0 0 1 8.8 9.5 2.8 2.8 0 0 1 4 9.5V7Z"/><path d="M5.5 12.5V20h13v-7.5"/><path d="M9.5 20v-4.5h5V20"/></svg>
+        </span>
+        <span class="text"><b>Magazine Você — Minha lojinha</b><span>Magazine Pedrohcampos · ofertas da Magalu</span></span>
+        <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" aria-labelledby="services-title">
+    <div class="section-head"><h2 id="services-title">O que eu faço</h2><span class="tag">Em destaque</span></div>
+
+    <div class="services">
+      <a class="service top" href="https://wa.me/5562981101187?text=Ol%C3%A1%2C%20Pedro!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20Sites%20Profissionais." target="_blank" rel="noopener">
+        <span class="s-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.9 5.7 3.9 9S14.5 18.4 12 21c-2.5-2.6-3.9-5.7-3.9-9S9.5 5.6 12 3Z"/></svg></span>
+        <b>Sites Profissionais</b>
+        <p>Site rápido, bonito e feito para converter visitantes em clientes.</p>
+        <span class="go">Pedir informações →</span>
+      </a>
+
+      <a class="service top" href="https://wa.me/5562981101187?text=Ol%C3%A1%2C%20Pedro!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20Landing%20Pages." target="_blank" rel="noopener">
+        <span class="s-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h5"/></svg></span>
+        <b>Landing Pages</b>
+        <p>Páginas focadas em vendas, lançamentos e captação de leads.</p>
+        <span class="go">Pedir informações →</span>
+      </a>
+
+      <a class="service top" href="https://wa.me/5562981101187?text=Ol%C3%A1%2C%20Pedro!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20Cat%C3%A1logos%20Digitais." target="_blank" rel="noopener">
+        <span class="s-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5Z"/><path d="M4 19a2 2 0 0 1 2-2h13"/></svg></span>
+        <b>Catálogos Digitais</b>
+        <p>Catálogo interativo para apresentar produtos e vender pelo WhatsApp.</p>
+        <span class="go">Pedir informações →</span>
+      </a>
+
+      <a class="service" href="https://wa.me/5562981101187?text=Ol%C3%A1%2C%20Pedro!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20Identidade%20Visual." target="_blank" rel="noopener">
+        <span class="s-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l1.8 4.6L18 9l-4.2 1.4L12 15l-1.8-4.6L6 9l4.2-1.4L12 3Z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15Z"/></svg></span>
+        <b>Identidade Visual</b>
+        <p>Logo e identidade completa para sua marca ser lembrada.</p>
+        <span class="go">Pedir informações →</span>
+      </a>
+
+      <a class="service" href="https://wa.me/5562981101187?text=Ol%C3%A1%2C%20Pedro!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20Design%20para%20Redes%20Sociais." target="_blank" rel="noopener">
+        <span class="s-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg></span>
+        <b>Design para Redes Sociais</b>
+        <p>Posts e carrosséis que param o scroll e atraem clientes.</p>
+        <span class="go">Pedir informações →</span>
+      </a>
+
+      <a class="service" href="https://wa.me/5562981101187?text=Ol%C3%A1%2C%20Pedro!%20Quero%20uma%20an%C3%A1lise%20do%20meu%20Instagram%20(PH%20Analisa)." target="_blank" rel="noopener">
+        <span class="s-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span>
+        <b>PH Analisa</b>
+        <p>Análise do seu Instagram com pontos de melhoria na prática.</p>
+        <span class="go">Pedir análise →</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <div class="about">
+    <h3>Prazer, eu sou o Pedro</h3>
+    <p>Empreendedor digital em <strong>Aparecida de Goiânia (GO)</strong> e fundador da <strong>PH Creative</strong>. Ajudo marcas e negócios a terem uma presença digital profissional — do visual das redes sociais ao site que vende. Meu lema é simples: <strong>criatividade sem barreiras</strong>.</p>
+  </div>
+
+  <!-- CTA -->
+  <section class="cta" aria-label="Chamada para ação">
+    <h3>Vamos tirar sua ideia <span class="hl">do papel?</span></h3>
+    <p>Me chama no WhatsApp e conta o que você precisa. Eu te respondo com os próximos passos e um orçamento sem compromisso.</p>
+    <a href="https://wa.me/5562981101187?text=Ol%C3%A1%2C%20Pedro!%20Vamos%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Z"/></svg>
+      Chamar no WhatsApp
+    </a>
+  </section>
+
+  <footer>
+    <img class="footer-logo" src="" data-b64="assets/img-2.b64" alt="Logo da PH Creative — Agência Digital" width="412" height="260" />
+    <p>Criatividade sem barreiras<br>© Pedro Henrique Campos · Aparecida de Goiânia — GO</p>
+  </footer>
+
+</main>
+<script>
+(function(){
+  document.querySelectorAll('img[data-b64]').forEach(function(img){
+    fetch(img.getAttribute('data-b64')).then(function(r){ return r.text(); }).then(function(b64){
+      img.src = 'data:image/png;base64,' + b64.trim();
+    });
+  });
+})();
+</script>
+</body>
+</html>
